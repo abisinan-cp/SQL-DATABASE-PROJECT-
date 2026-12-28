@@ -73,7 +73,7 @@ MySQL, MySQL Workbench
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-025E8C?style=for-the-badge)
 
-![Uploading sql pro.gif…]()
+<img width="800" height="340" alt="sql-pro" src="https://github.com/user-attachments/assets/afd8f656-edda-4809-b3d9-d777af77daab" />
 
 </div>
 
